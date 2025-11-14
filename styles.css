@@ -1,0 +1,112 @@
+body {
+  box-sizing: border-box;
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-10px); }
+  60% { transform: translateY(-5px); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+.bounce-animation {
+  animation: bounce 2s infinite;
+}
+
+.float-animation {
+  animation: float 3s ease-in-out infinite;
+}
+
+.pulse-animation {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #ff6b6b 0%, #ffd93d 50%, #6bcf7f 100%);
+}
+
+.service-card {
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.confetti {
+  position: fixed;
+  top: -10px;
+  width: 10px;
+  height: 10px;
+  opacity: 0.8;
+  border-radius: 2px;
+/*  background: #ff6b6b; */
+  animation: confetti-fall 3s linear forwards;
+}
+
+@keyframes confetti-fall {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(110vh) rotate(720deg); opacity: 0; }
+}
+
+/* WhatsApp Floating button Style */
+.whatsapp-float {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 20px;
+  right: 5%;
+  background-color: #25d366;
+  color: #fff;
+  border-radius: 50%;
+  text-align: center;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+.whatsapp-float img {
+  width: 40px;
+  margin-top: 10px;
+  margin-left: 10px;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  transition: 0.3s;
+}
+
+/* Invoice Generator Floating Button (mirrored from WhatsApp) */
+.invoice-button {
+  position: fixed;
+  width: 30px;
+  height: 30px;
+  bottom: 10px;
+  right: 99%; /* moved left so it doesn’t overlap WhatsApp */
+  background-color: #4d96ff; /* distinct blue tone for visual contrast */
+  color: #fff;
+  border-radius: 50%;
+  text-align: center;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+ /* z-index: 1000; */
+}
+
+.invoice-button img {
+  width: 20px;
+  margin-top: 5px;
+  margin-left: 5px;
+}
+
+.invoice-button:hover {
+  transform: scale(1.1);
+  transition: 0.3s;
+}

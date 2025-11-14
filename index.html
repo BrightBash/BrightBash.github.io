@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bright Bash - Party Services</title>
+
+    <!-- SDKs and Tailwind -->
+    <script src="/_sdk/element_sdk.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      @view-transition {
+        navigation: auto;
+      }
+    </style>
+  </head>
+
+  <body class="min-h-full">
+    <main class="min-h-full">
+      <!-- Hero Section -->
+      <section
+        class="gradient-bg min-h-screen flex items-center justify-center relative overflow-hidden"
+      >
+        <!-- Animated confetti -->
+        <div
+          class="confetti"
+          style="left: 10%; animation-delay: 0s; background: #ff6b6b"
+        ></div>
+        <div
+          class="confetti"
+          style="left: 20%; animation-delay: 0.5s; background: #ffd93d"
+        ></div>
+        <div
+          class="confetti"
+          style="left: 30%; animation-delay: 1s; background: #6bcf7f"
+        ></div>
+        <div
+          class="confetti"
+          style="left: 40%; animation-delay: 1.5s; background: #ff6b6b"
+        ></div>
+        <div
+          class="confetti"
+          style="left: 50%; animation-delay: 2s; background: #ffd93d"
+        ></div>
+        <div
+          class="confetti"
+          style="left: 60%; animation-delay: 2.5s; background: #6bcf7f"
+        ></div>
+        <div
+          class="confetti"
+          style="left: 70%; animation-delay: 0.3s; background: #ff6b6b"
+        ></div>
+        <div
+          class="confetti"
+          style="left: 80%; animation-delay: 0.8s; background: #ffd93d"
+        ></div>
+        <div
+          class="confetti"
+          style="left: 90%; animation-delay: 1.3s; background: #6bcf7f"
+        ></div>
+
+        <div class="text-center text-white px-6 z-10">
+          <div class="bounce-animation mb-8">
+            <span class="text-8xl">🎉</span>
+          </div>
+          <h1
+            id="main-title"
+            class="text-6xl md:text-8xl font-bold mb-6 drop-shadow-lg"
+          >
+            Bright Bash
+          </h1>
+          <p id="tagline" class="text-2xl md:text-3xl mb-8 drop-shadow-md">
+            Making parties fun, memorable and mess-free!
+          </p>
+          <button
+            id="hero-cta"
+            class="bg-white text-gray-800 px-8 py-4 rounded-full text-xl font-semibold hover:bg-gray-100 transform hover:scale-105 transition-all duration-300 shadow-lg pulse-animation"
+          >
+            Let's Plan Your Party! 🎈
+          </button>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section class="py-20 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+          <h2
+            id="services-title"
+            class="text-5xl font-bold text-center mb-16 text-gray-800"
+          >
+            Our Party Services
+          </h2>
+          <div class="grid md:grid-cols-3 gap-8">
+            <!-- Event Planning -->
+            <div
+              class="service-card bg-gradient-to-br from-red-100 to-red-200 p-8 rounded-3xl text-center border-4 border-red-300"
+            >
+              <div class="float-animation mb-6">
+                <span class="text-6xl">🎈</span>
+              </div>
+              <h3
+                id="event-planning-title"
+                class="text-2xl font-bold mb-4 text-red-700"
+              >
+                Event Planning
+              </h3>
+              <p id="event-planning-description" class="text-gray-700 mb-6">
+                From birthday bashes to corporate celebrations, we handle every
+                detail to make your event spectacular and stress-free!
+              </p>
+              <a
+                href="https://wa.me/27703506186?text=Hi%20Bright%20Bash!%20I%27d%20like%20to%20book%20my%20event%20with%20you!"
+              >
+                <button
+                  class="bg-red-500 text-white px-6 py-3 rounded-full hover:bg-red-600 transform hover:scale-105 transition-all duration-300 font-semibold"
+                >
+                  Plan My Event ✨
+                </button></a
+              >
+            </div>
+
+            <!-- Catering -->
+            <div
+              class="service-card bg-gradient-to-br from-yellow-100 to-yellow-200 p-8 rounded-3xl text-center border-4 border-yellow-300"
+            >
+              <div class="float-animation mb-6" style="animation-delay: 0.5s">
+                <span class="text-6xl">🍽️</span>
+              </div>
+              <h3
+                id="catering-title"
+                class="text-2xl font-bold mb-4 text-yellow-700"
+              >
+                Catering
+              </h3>
+              <p id="catering-description" class="text-gray-700 mb-6">
+                Delicious food that wows your guests! From appetizers to
+                desserts, we serve up memorable flavors for any occasion.
+              </p>
+              <a
+                href="https://wa.me/27703506186?text=Hi%20Bright%20Bash!%20I%27d%20like%20to%20find%20out%20more%20about%20your%20catering%20services!%20"
+              >
+                <button
+                  class="bg-yellow-500 text-white px-6 py-3 rounded-full hover:bg-yellow-600 transform hover:scale-105 transition-all duration-300 font-semibold"
+                >
+                  Taste the Magic 🍰
+                </button></a
+              >
+            </div>
+
+            <!-- Cleaning -->
+            <div
+              class="service-card bg-gradient-to-br from-green-100 to-green-200 p-8 rounded-3xl text-center border-4 border-green-300"
+            >
+              <div class="float-animation mb-6" style="animation-delay: 1s">
+                <span class="text-6xl">🧹</span>
+              </div>
+              <h3
+                id="cleaning-title"
+                class="text-2xl font-bold mb-4 text-green-700"
+              >
+                Cleaning
+              </h3>
+              <p id="cleaning-description" class="text-gray-700 mb-6">
+                Party hard, clean easy! Our professional cleaning crew ensures
+                you can enjoy your event without worrying about the aftermath.
+              </p>
+              <a
+                href="https://wa.me/27703506186?text=Hi%20Bright%20Bash!%20I%27d%20like%20to%20book%20your%20cleaning%20service.%20Please%20send%20help!%20"
+              >
+                <button
+                  class="bg-green-500 text-white px-6 py-3 rounded-full hover:bg-green-600 transform hover:scale-105 transition-all duration-300 font-semibold"
+                >
+                  Stay Mess-Free 🌟
+                </button></a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Fun Section -->
+      <section
+        class="py-20 px-6 bg-gradient-to-r from-purple-400 via-pink-400 to-red-400"
+      >
+        <div class="max-w-4xl mx-auto text-center text-white">
+          <h2 class="text-4xl font-bold mb-8">Ready to Party? 🎊</h2>
+          <p class="text-xl mb-8">Click the party button to see some magic!</p>
+          <button
+            id="party-button"
+            class="bg-white text-purple-600 px-12 py-6 rounded-full text-2xl font-bold hover:bg-gray-100 transform hover:scale-110 transition-all duration-300 shadow-xl"
+          >
+            🎉 PARTY TIME! 🎉
+          </button>
+          <div
+            id="party-message"
+            class="mt-8 text-2xl font-bold opacity-0 transition-opacity duration-500"
+          ></div>
+        </div>
+      </section>
+
+      <!-- Call to Action -->
+      <section class="py-20 px-6 bg-gray-900 text-white text-center">
+        <div class="max-w-4xl mx-auto">
+          <h2 id="cta-title" class="text-4xl font-bold mb-8">
+            Let's Make Your Next Event Unforgettable!
+          </h2>
+          <p class="text-xl mb-8">
+            Contact Bright Bash today and let us handle the planning, catering,
+            and cleaning while you focus on having fun!
+          </p>
+          <a
+            href="https://wa.me/27703506186?text=Hi%20Bright%20Bash!%20I%27d%20like%20to%20book%20your%20cleaning%20service.%20Please%20send%20help!%20"
+          >
+            <button
+              id="cta-button"
+              class="bg-gradient-to-r from-red-500 via-yellow-500 to-green-500 text-white px-10 py-4 rounded-full text-xl font-bold hover:from-red-600 hover:via-yellow-600 hover:to-green-600 transform hover:scale-105 transition-all duration-300 shadow-lg"
+            >
+              Get Started Today! 🚀
+            </button></a
+          >
+        </div>
+      </section>
+    </main>
+
+    <a
+      href="https://wa.me/27703506186?text=Hi%20Bright%20Bash!%20I%27d%20like%20to%20find%20out%20more%20about%20your%20services%20😁"
+      .
+      target=" _blank"
+      class="whatsapp-float"
+      target="_blank"
+      aria-label="Chat on WhatsApp"
+    >
+      <img
+        src="https://cdn-icons-png.flaticon.com/512/733/733585.png"
+        alt="WhatsApp"
+      />
+    </a>
+
+    <p>
+      <a
+        href="https://knwessels.github.io/invoice.html"
+        class="invoice-button"
+        aria-label="Generate Invoice"
+        title="Generate Invoice"
+        ><img src="https://knwessels.github.io\invoice-ico.jpg" alt=""
+      /></a>
+    </p>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+  </body>
+</html>
